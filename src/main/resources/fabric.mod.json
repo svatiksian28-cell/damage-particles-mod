@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "damageparticles",
+  "version": "${version}",
+  "name": "Damage Particles",
+  "description": "Adds custom particles to all mobs when they take damage",
+  "authors": ["YourName"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/damageparticles/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.damageparticles.DamageParticlesMod"],
+    "client": ["com.damageparticles.DamageParticlesClient"]
+  },
+  "mixins": [
+    "damageparticles.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

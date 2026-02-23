@@ -1,0 +1,8 @@
+{
+  "textures": [
+    "damageparticles:damage_crit_0",
+    "damageparticles:damage_crit_1",
+    "damageparticles:damage_crit_2",
+    "damageparticles:damage_crit_3"
+  ]
+}
